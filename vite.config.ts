@@ -7,7 +7,6 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
-  // Vercel needs Nitro's serverless preset rather than the local/Cloudflare default.
   nitro: {
     preset: "vercel",
   },
